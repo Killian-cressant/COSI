@@ -5,6 +5,9 @@
 
 Code implementation for : GNN graph structures in network anomaly detection (NOMS 2025)
 
+Data : https://github.com/cedric-cnam/5G3E-dataset
+(currently tested only on V1)
+
 Requirements for GDN :
 
     Python >= 3.6
